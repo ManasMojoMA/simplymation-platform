@@ -1,0 +1,29 @@
+{
+  "name": "simplymation-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Phase 1 — the Recall Engine, run by hand for one real garage. No console, no database yet.",
+  "scripts": {
+    "auth": "tsx src/scripts/auth.ts",
+    "run": "tsx src/scripts/run.ts",
+    "dry-run": "tsx src/scripts/run.ts --dry-run",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "googleapis": "^174.0.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^4.1.10"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

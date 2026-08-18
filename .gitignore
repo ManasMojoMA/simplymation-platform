@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Client configs carry real business details — names, phone numbers, service
+# histories. Only the example is tracked.
+clients/*.json
+!clients/example.json
+
+# Credentials for whichever Google account runs an automation.
+credentials/
+*-service-account.json

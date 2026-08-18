@@ -1,0 +1,50 @@
+{
+  "_comment": "Copy to clients/<client-key>.json and edit. Real client files are gitignored. Every value here is CONFIG, not code — the same engine serves a dental clinic with different numbers.",
+
+  "businessName": "Sharma Tyre House",
+  "timezone": "Asia/Kolkata",
+  "countryCode": "91",
+
+  "sheetId": "PASTE_THE_SPREADSHEET_ID_FROM_ITS_URL",
+  "jobsTab": "Jobs",
+  "dueTab": "Due Today",
+  "headerRows": 1,
+
+  "columns": {
+    "date": "A",
+    "vehicle": "B",
+    "customer": "C",
+    "phone": "D",
+    "services": "E",
+    "odometer": "F"
+  },
+
+  "services": [
+    {
+      "key": "alignment",
+      "label": "wheel alignment",
+      "matches": ["alignment", "align"],
+      "intervalMonths": 6,
+      "typicalPrice": 400
+    },
+    {
+      "key": "balancing",
+      "label": "wheel balancing",
+      "matches": ["balancing", "balance"],
+      "intervalMonths": 6,
+      "typicalPrice": 200
+    },
+    {
+      "key": "tyres",
+      "label": "new tyres",
+      "matches": ["tyre", "tire"],
+      "intervalMonths": 36,
+      "typicalPrice": 9000
+    }
+  ],
+
+  "messageTemplate": "Namaste {{name}} ji, your {{vehicle}} is due for {{service}} — last done {{lastDone}}. Shall we book you in this week? — {{business}}",
+
+  "maxPerRun": 25,
+  "cooldownDays": 60
+}
